@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bliss Salon</title>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+<style>
+body{margin:0;font-family:Arial;background:#fff;color:#333}
+
+/* HEADER */
+header{
+background:linear-gradient(135deg,#ff6b9d,#c44569);
+position:fixed;width:100%;top:0;z-index:1000;color:#fff;
+}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1rem}
+.logo{font-size:1.5rem;font-weight:bold}
+
+/* HERO */
+.hero{
+height:100vh;display:flex;justify-content:center;align-items:center;
+background:#ff6b9d;color:#fff;text-align:center;
+}
+.hero h1{font-size:2.5rem}
+.btn{
+background:#fff;color:#ff6b9d;padding:10px 20px;border-radius:30px;text-decoration:none;
+}
+
+/* SERVICES */
+.services{padding:80px 20px;text-align:center}
+.card{padding:20px;border-radius:10px;box-shadow:0 0 10px #ccc;margin:10px}
+
+/* GALLERY */
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;padding:20px}
+.gallery div{
+height:150px;background-size:cover;border-radius:10px;
+}
+.gallery div:nth-child(1){background:url('https://picsum.photos/300/300?1')}
+.gallery div:nth-child(2){background:url('https://picsum.photos/300/300?2')}
+.gallery div:nth-child(3){background:url('https://picsum.photos/300/300?3')}
+.gallery div:nth-child(4){background:url('https://picsum.photos/300/300?4')}
+
+/* CONTACT */
+.contact{padding:40px;text-align:center;background:#f8f8f8}
+
+/* WHATSAPP BUTTON */
+.whatsapp{
+position:fixed;bottom:20px;right:20px;
+background:#25D366;color:#fff;
+padding:15px;border-radius:50%;font-size:20px;
+text-decoration:none;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+.hero h1{font-size:1.8rem}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">Bliss Salon</div>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Beauty Redefined</h1>
+<p>Salon Services at Best Price</p>
+<a href="#contact" class="btn">Book Now</a>
+</div>
+</section>
+
+<section class="services">
+<h2>Our Services</h2>
+<div class="card">Haircut - ₹500</div>
+<div class="card">Facial - ₹800</div>
+<div class="card">Nail Art - ₹300</div>
+</section>
+
+<section class="gallery">
+<div></div>
+<div></div>
+<div></div>
+<div></div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact</h2>
+<p>📍 Ayodhya, Niyawa Chauraha</p>
+<p>📞 7307213900</p>
+</section>
+
+<!-- WHATSAPP BUTTON -->
+<a href="https://wa.me/917307213900" class="whatsapp">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>
